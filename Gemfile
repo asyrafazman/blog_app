@@ -54,7 +54,7 @@ gem "image_processing", "~> 1.2"
 gem "active_storage_validations"
 
 # Friendly id
-gem "friendly_id", "~> 5.5.0"
+gem "friendly_id", "~> 5.6.0"
 
 # SEO
 gem "meta-tags"
